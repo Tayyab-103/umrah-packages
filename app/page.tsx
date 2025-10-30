@@ -155,7 +155,7 @@ export default function Home() {
   ]
 
   const handleWhatsApp = () => {
-    const phoneNumber = "1234567890" // Replace with your WhatsApp number
+    const phoneNumber = "03027249657" // Replace with your WhatsApp number
     const message = "Assalamu Alaikum! I am interested in your Umrah packages. Please provide more information."
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, "_blank")
